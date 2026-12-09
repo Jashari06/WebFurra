@@ -5,9 +5,10 @@
    ========================================================= */
 export const CONFIG = {
   // Öffentliche Adresse der Website, ohne Schrägstrich am Ende.
-  // Domain: balkan-bäeckerei-grill.de (vom Inhaber so angegeben, 17.11.2026).
+  // Domain: www.balkan-bäckerei-grill.de (live auf Vercel, 09.12.2026). Vercel leitet die
+  // Adresse ohne "www" dauerhaft (308) auf www weiter – daher ist www die Hauptadresse.
   // Umlaut-Domains stehen in Links in der ASCII-Form (Punycode) – Browser zeigen sie mit "ä" an.
-  siteUrl: "https://xn--balkan-beckerei-grill-d2b.de",
+  siteUrl: "https://www.xn--balkan-bckerei-grill-izb.de",
   siteUrlConfirmed: true,
 
   // Anschrift. street leer lassen, solange sie nicht feststeht:
